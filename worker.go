@@ -55,3 +55,5 @@ func (worker *Worker) processTask(task *Task) {
 
 	log.Printf("Finished task ID: %s", task.ID)
 }
+
+// test
